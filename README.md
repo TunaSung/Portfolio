@@ -14,5 +14,5 @@
 
 ## 🛠️ 技術棧
 - **Frontend**：React (Vite) + Tailwind CSS
-- **Animation**：framer-motion + Typewirte-effect + AOS
+- **Animation**：framer-motion + Typewriter-effect + AOS
 - **Deploy**：Vercel
